@@ -1,0 +1,22 @@
+#python 
+_pycache_/
+*.py[cod]
+.venv/
+
+#Enviroinment
+.env
+
+#Node
+node_modules/
+dist/
+
+#vs code
+.vscode/
+
+#Uploaded files
+uploads/
+temp/
+
+#os
+.DS_Store
+Thumbs.db
